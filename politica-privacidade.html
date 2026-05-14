@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Gabarita OAB</title>
+  <meta name="description" content="Política de Privacidade do Gabarita OAB. Saiba como coletamos, usamos e protegemos seus dados pessoais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1A1A1A;
+      background: #F9FAFB;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    i[data-lucide] { display: inline-flex; align-items: center; justify-content: center; }
+    i[data-lucide] svg { display: block; }
+
+    :root {
+      --red-dark:   #8B0000;
+      --red-main:   #C8102E;
+      --red-mid:    #E63950;
+      --red-light:  #FFF5F7;
+      --gold:       #F59E0B;
+      --gold-dark:  #D97706;
+      --text-dark:  #1A1A1A;
+      --text-mid:   #374151;
+      --text-light: #6B7280;
+      --white:      #FFFFFF;
+      --gray-light: #F9FAFB;
+      --gray-border:#E5E7EB;
+      --radius:     12px;
+      --shadow:     0 1px 4px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.07);
+    }
+
+    /* ===== PROGRESS BAR ===== */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--red-dark), var(--red-mid));
+      z-index: 200;
+      transition: width .1s linear;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--red-dark);
+      padding: 14px 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,.25);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar-logo {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -.02em;
+    }
+    .navbar-logo span { color: var(--gold); }
+    .navbar-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: rgba(255,255,255,.75);
+      font-size: .875rem;
+      font-weight: 600;
+      transition: color .2s;
+      padding: 6px 14px;
+      border-radius: 99px;
+      border: 1px solid rgba(255,255,255,.2);
+    }
+    .navbar-back:hover { color: var(--gold); border-color: rgba(245,158,11,.4); }
+    .navbar-back svg { width: 14px; height: 14px; }
+
+    /* ===== HERO ===== */
+    .page-hero {
+      background: linear-gradient(135deg, var(--red-dark) 0%, var(--red-main) 100%);
+      padding: 52px 0 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+    }
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .8rem;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 20px;
+    }
+    .breadcrumb a { color: rgba(255,255,255,.6); transition: color .2s; }
+    .breadcrumb a:hover { color: var(--gold); }
+    .breadcrumb svg { width: 12px; height: 12px; }
+    .hero-content {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 40px;
+    }
+    .hero-text .hero-icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: rgba(255,255,255,.12);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .hero-text .hero-icon-wrap svg { width: 26px; height: 26px; }
+    .hero-text h1 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero-text p {
+      color: rgba(255,255,255,.68);
+      font-size: .95rem;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .hero-stat {
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 12px;
+      padding: 14px 20px;
+      text-align: center;
+      min-width: 90px;
+    }
+    .hero-stat strong {
+      display: block;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .hero-stat span {
+      font-size: .72rem;
+      color: rgba(255,255,255,.6);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .hero-wave {
+      display: block;
+      width: 100%;
+      margin-bottom: -1px;
+    }
+
+    /* ===== LAYOUT ===== */
+    .page-layout {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar {
+      position: sticky;
+      top: 80px;
+    }
+    .sidebar-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--gray-border);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .sidebar-header {
+      background: var(--red-dark);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+      font-size: .8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+    }
+    .sidebar-header svg { width: 14px; height: 14px; color: var(--gold); }
+    .sidebar-nav { padding: 8px 0; }
+    .sidebar-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 18px;
+      font-size: .83rem;
+      font-weight: 500;
+      color: var(--text-mid);
+      cursor: pointer;
+      transition: background .15s, color .15s;
+      border-left: 3px solid transparent;
+    }
+    .sidebar-link:hover {
+      background: var(--red-light);
+      color: var(--red-main);
+    }
+    .sidebar-link.active {
+      background: var(--red-light);
+      color: var(--red-main);
+      font-weight: 700;
+      border-left-color: var(--red-main);
+    }
+    .sidebar-num {
+      width: 20px;
+      height: 20px;
+      background: var(--gray-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .7rem;
+      font-weight: 800;
+      color: var(--text-light);
+      flex-shrink: 0;
+      transition: background .15s, color .15s;
+    }
+    .sidebar-link.active .sidebar-num,
+    .sidebar-link:hover .sidebar-num {
+      background: var(--red-main);
+      color: var(--white);
+    }
+    .sidebar-update {
+      border-top: 1px solid var(--gray-border);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: .75rem;
+      color: var(--text-light);
+    }
+    .sidebar-update svg { width: 13px; height: 13px; }
+
+    /* ===== CONTENT ===== */
+    .content-area {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .intro-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--gray-border);
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+    }
+    .intro-card p {
+      font-size: .97rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+    .intro-card p:last-child { margin-bottom: 0; }
+    .lgpd-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #EFF6FF;
+      color: #1D4ED8;
+      font-size: .78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-top: 4px;
+    }
+    .lgpd-badge svg { width: 13px; height: 13px; }
+
+    .section-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--gray-border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      scroll-margin-top: 90px;
+    }
+    .section-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 28px;
+      border-bottom: 1px solid var(--gray-border);
+      background: var(--gray-light);
+    }
+    .section-num-badge {
+      width: 32px;
+      height: 32px;
+      background: var(--red-dark);
+      color: var(--white);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .8rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .section-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--red-light);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red-main);
+      flex-shrink: 0;
+    }
+    .section-icon svg { width: 18px; height: 18px; }
+    .section-card-header h2 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--red-dark);
+    }
+    .section-card-body {
+      padding: 24px 28px;
+    }
+    .section-card-body p {
+      font-size: .94rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+    .section-card-body p:last-child { margin-bottom: 0; }
+    .section-card-body ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .section-card-body ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .93rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+    .li-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--red-main);
+      border-radius: 50%;
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+    .contact-link {
+      color: var(--red-main);
+      font-weight: 600;
+    }
+    .contact-link:hover { text-decoration: underline; }
+    .info-box {
+      background: #EFF6FF;
+      border-left: 3px solid #3B82F6;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      font-size: .88rem;
+      color: #1E40AF;
+      line-height: 1.7;
+      margin-top: 12px;
+    }
+    .info-box strong { font-weight: 700; }
+
+    /* ===== BACK TO TOP ===== */
+    #back-top {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 99;
+      width: 44px;
+      height: 44px;
+      background: var(--red-dark);
+      color: var(--white);
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,.25);
+      transition: background .2s, transform .2s;
+    }
+    #back-top:hover { background: var(--red-main); transform: translateY(-3px); }
+    #back-top.visible { display: flex; }
+    #back-top svg { width: 18px; height: 18px; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--red-dark);
+      color: rgba(255,255,255,.6);
+      padding: 32px 0;
+      text-align: center;
+      font-size: .85rem;
+    }
+    footer strong { color: var(--white); }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .footer-links a { color: rgba(255,255,255,.5); transition: color .2s; }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .page-layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+      .sidebar-card { display: none; }
+      .hero-stats { display: none; }
+    }
+    @media (max-width: 600px) {
+      .page-hero { padding: 36px 0 0; }
+      .section-card-header { padding: 16px 20px; }
+      .section-card-body { padding: 18px 20px; }
+      .intro-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="progress-bar"></div>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="navbar-logo">Gabarita<span>OAB</span></div>
+      <a href="index-oab.html" class="navbar-back">
+        <i data-lucide="arrow-left"></i>
+        Voltar ao início
+      </a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="hero-inner">
+      <div class="breadcrumb">
+        <a href="index-oab.html">Início</a>
+        <i data-lucide="chevron-right"></i>
+        <span>Política de Privacidade</span>
+      </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-icon-wrap"><i data-lucide="shield"></i></div>
+          <h1>Política de Privacidade</h1>
+          <p>Como coletamos, usamos e protegemos seus dados pessoais</p>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>10</strong>
+            <span>Seções</span>
+          </div>
+          <div class="hero-stat">
+            <strong>LGPD</strong>
+            <span>Conforme</span>
+          </div>
+          <div class="hero-stat">
+            <strong>Mai/25</strong>
+            <span>Atualizado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 40" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,32 C360,0 1080,64 1440,32 L1440,40 L0,40 Z" fill="#F9FAFB"/>
+    </svg>
+  </div>
+
+  <div class="page-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-header">
+          <i data-lucide="list"></i>
+          Índice
+        </div>
+        <nav class="sidebar-nav" id="toc">
+          <a class="sidebar-link" onclick="scrollTo('s1')"><span class="sidebar-num">1</span>Dados coletados</a>
+          <a class="sidebar-link" onclick="scrollTo('s2')"><span class="sidebar-num">2</span>Como usamos seus dados</a>
+          <a class="sidebar-link" onclick="scrollTo('s3')"><span class="sidebar-num">3</span>Compartilhamento</a>
+          <a class="sidebar-link" onclick="scrollTo('s4')"><span class="sidebar-num">4</span>Cookies</a>
+          <a class="sidebar-link" onclick="scrollTo('s5')"><span class="sidebar-num">5</span>Segurança dos dados</a>
+          <a class="sidebar-link" onclick="scrollTo('s6')"><span class="sidebar-num">6</span>Retenção dos dados</a>
+          <a class="sidebar-link" onclick="scrollTo('s7')"><span class="sidebar-num">7</span>Seus direitos (LGPD)</a>
+          <a class="sidebar-link" onclick="scrollTo('s8')"><span class="sidebar-num">8</span>Links externos</a>
+          <a class="sidebar-link" onclick="scrollTo('s9')"><span class="sidebar-num">9</span>Alterações na política</a>
+          <a class="sidebar-link" onclick="scrollTo('s10')"><span class="sidebar-num">10</span>Contato</a>
+        </nav>
+        <div class="sidebar-update">
+          <i data-lucide="calendar"></i>
+          Última atualização: maio de 2025
+        </div>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <div class="content-area">
+
+      <div class="intro-card">
+        <p>
+          Esta Política de Privacidade descreve como o <strong>Gabarita OAB</strong> coleta, utiliza,
+          armazena e protege as informações pessoais dos usuários que acessam nosso site e adquirem
+          nossos produtos digitais. Ao realizar uma compra ou navegar em nosso site, você concorda
+          com os termos descritos neste documento.
+        </p>
+        <p>
+          Estamos em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>
+          e demais normas aplicáveis à proteção de dados pessoais no Brasil.
+        </p>
+        <span class="lgpd-badge"><i data-lucide="shield-check"></i> Conforme com a LGPD — Lei nº 13.709/2018</span>
+      </div>
+
+      <div class="section-card" id="s1">
+        <div class="section-card-header">
+          <div class="section-num-badge">01</div>
+          <div class="section-icon"><i data-lucide="database"></i></div>
+          <h2>Dados coletados</h2>
+        </div>
+        <div class="section-card-body">
+          <p>Coletamos apenas as informações necessárias para processar sua compra e entregar o produto:</p>
+          <ul>
+            <li><span class="li-dot"></span><div><strong>Nome completo</strong> — para identificação do comprador.</div></li>
+            <li><span class="li-dot"></span><div><strong>Endereço de e-mail</strong> — para envio do link de download do ebook após a confirmação do pagamento.</div></li>
+            <li><span class="li-dot"></span><div><strong>Dados de pagamento</strong> — processados diretamente pela plataforma Asaas. Não armazenamos dados de cartão de crédito em nossos servidores.</div></li>
+            <li><span class="li-dot"></span><div><strong>Dados de navegação</strong> — endereço IP, tipo de navegador e páginas acessadas, coletados automaticamente para fins de segurança e análise de desempenho.</div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-card" id="s2">
+        <div class="section-card-header">
+          <div class="section-num-badge">02</div>
+          <div class="section-icon"><i data-lucide="settings"></i></div>
+          <h2>Como usamos seus dados</h2>
+        </div>
+        <div class="section-card-body">
+          <p>Seus dados são utilizados exclusivamente para as seguintes finalidades:</p>
+          <ul>
+            <li><span class="li-dot"></span><div>Processar e confirmar seu pedido de compra.</div></li>
+            <li><span class="li-dot"></span><div>Enviar o link de download do ebook por e-mail após o pagamento.</div></li>
+            <li><span class="li-dot"></span><div>Responder a dúvidas e solicitações de suporte.</div></li>
+            <li><span class="li-dot"></span><div>Cumprir obrigações legais e regulatórias.</div></li>
+            <li><span class="li-dot"></span><div>Melhorar a experiência de navegação no site.</div></li>
+          </ul>
+          <p>Não utilizamos seus dados para envio de publicidade de terceiros nem para fins que não estejam descritos nesta política.</p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s3">
+        <div class="section-card-header">
+          <div class="section-num-badge">03</div>
+          <div class="section-icon"><i data-lucide="share-2"></i></div>
+          <h2>Compartilhamento de dados</h2>
+        </div>
+        <div class="section-card-body">
+          <p>Seus dados não são vendidos, alugados ou cedidos a terceiros para fins comerciais. O compartilhamento ocorre apenas nas seguintes situações:</p>
+          <ul>
+            <li><span class="li-dot"></span><div><strong>Asaas Serviços Financeiros:</strong> plataforma de pagamento utilizada para processar transações. Os dados são tratados conforme a política de privacidade da Asaas.</div></li>
+            <li><span class="li-dot"></span><div><strong>Obrigação legal:</strong> quando exigido por lei, decisão judicial ou autoridade competente.</div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-card" id="s4">
+        <div class="section-card-header">
+          <div class="section-num-badge">04</div>
+          <div class="section-icon"><i data-lucide="cookie"></i></div>
+          <h2>Cookies</h2>
+        </div>
+        <div class="section-card-body">
+          <p>
+            Nosso site pode utilizar cookies de sessão para garantir o correto funcionamento das páginas
+            e cookies de análise para entender o comportamento dos visitantes de forma agregada e anônima.
+          </p>
+          <p>
+            Você pode configurar seu navegador para recusar cookies. Isso pode afetar o funcionamento
+            de algumas funcionalidades do site, mas não impedirá o acesso ao conteúdo principal.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s5">
+        <div class="section-card-header">
+          <div class="section-num-badge">05</div>
+          <div class="section-icon"><i data-lucide="lock"></i></div>
+          <h2>Segurança dos dados</h2>
+        </div>
+        <div class="section-card-body">
+          <p>
+            Adotamos medidas técnicas e organizacionais adequadas para proteger seus dados contra
+            acesso não autorizado, alteração, divulgação ou destruição. As transações financeiras
+            são realizadas em ambiente criptografado (SSL/TLS) pela plataforma Asaas.
+          </p>
+          <div class="info-box">
+            <strong>Aviso importante:</strong> apesar de nossos esforços, nenhum sistema é 100% inviolável.
+            Em caso de incidente de segurança que possa afetar seus dados, notificaremos você e a ANPD
+            conforme previsto na LGPD.
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card" id="s6">
+        <div class="section-card-header">
+          <div class="section-num-badge">06</div>
+          <div class="section-icon"><i data-lucide="clock"></i></div>
+          <h2>Retenção dos dados</h2>
+        </div>
+        <div class="section-card-body">
+          <p>
+            Seus dados são armazenados pelo período necessário para cumprir as finalidades descritas
+            nesta política, respeitando os prazos legais aplicáveis (ex.: obrigações fiscais e
+            contábeis previstas na legislação brasileira).
+          </p>
+          <p>
+            Após o prazo necessário, os dados são excluídos ou anonimizados de forma segura.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s7">
+        <div class="section-card-header">
+          <div class="section-num-badge">07</div>
+          <div class="section-icon"><i data-lucide="user-check"></i></div>
+          <h2>Seus direitos (LGPD)</h2>
+        </div>
+        <div class="section-card-body">
+          <p>Como titular dos dados, você tem os seguintes direitos garantidos pela LGPD:</p>
+          <ul>
+            <li><span class="li-dot"></span><div><strong>Acesso:</strong> solicitar confirmação e acesso aos seus dados pessoais tratados por nós.</div></li>
+            <li><span class="li-dot"></span><div><strong>Correção:</strong> solicitar a correção de dados incompletos, inexatos ou desatualizados.</div></li>
+            <li><span class="li-dot"></span><div><strong>Exclusão:</strong> solicitar a eliminação dos seus dados, quando permitido por lei.</div></li>
+            <li><span class="li-dot"></span><div><strong>Portabilidade:</strong> receber seus dados em formato estruturado e interoperável.</div></li>
+            <li><span class="li-dot"></span><div><strong>Revogação do consentimento:</strong> retirar seu consentimento a qualquer momento.</div></li>
+            <li><span class="li-dot"></span><div><strong>Oposição:</strong> opor-se ao tratamento de dados em determinadas situações.</div></li>
+          </ul>
+          <p>
+            Para exercer seus direitos, entre em contato pelo e-mail
+            <a href="mailto:contato@gabaritaoab.com.br" class="contact-link">contato@gabaritaoab.com.br</a>.
+            Responderemos em até 15 dias úteis.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s8">
+        <div class="section-card-header">
+          <div class="section-num-badge">08</div>
+          <div class="section-icon"><i data-lucide="link"></i></div>
+          <h2>Links externos</h2>
+        </div>
+        <div class="section-card-body">
+          <p>
+            Nosso site pode conter links para sites de terceiros (como a plataforma de pagamento Asaas).
+            Não somos responsáveis pelas práticas de privacidade ou pelo conteúdo desses sites.
+            Recomendamos a leitura das políticas de privacidade de cada plataforma.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s9">
+        <div class="section-card-header">
+          <div class="section-num-badge">09</div>
+          <div class="section-icon"><i data-lucide="refresh-cw"></i></div>
+          <h2>Alterações nesta política</h2>
+        </div>
+        <div class="section-card-body">
+          <p>
+            Esta Política de Privacidade pode ser atualizada periodicamente. A data de última atualização
+            estará sempre indicada no topo deste documento. Recomendamos consulta periódica.
+            O uso continuado do site após alterações implica concordância com a nova versão.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-card" id="s10">
+        <div class="section-card-header">
+          <div class="section-num-badge">10</div>
+          <div class="section-icon"><i data-lucide="mail"></i></div>
+          <h2>Contato</h2>
+        </div>
+        <div class="section-card-body">
+          <p>Para dúvidas, solicitações ou exercício dos seus direitos, entre em contato:</p>
+          <ul>
+            <li><span class="li-dot"></span><div><strong>E-mail:</strong> <a href="mailto:contato@gabaritaoab.com.br" class="contact-link">contato@gabaritaoab.com.br</a></div></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="mailto:contato@gabaritaoab.com.br">contato@gabaritaoab.com.br</a>
+        <a href="politica-privacidade.html">Política de Privacidade</a>
+        <a href="termos-de-uso.html">Termos de Uso</a>
+      </div>
+      <p>&copy; 2025 <strong>Gabarita OAB</strong> · Todos os direitos reservados</p>
+      <p style="margin-top:8px; font-size:.8rem;">Este produto é um ebook digital (PDF). Não possui vínculo com a OAB ou a FGV.</p>
+    </div>
+  </footer>
+
+  <button id="back-top" title="Voltar ao topo">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script>
+    lucide.createIcons();
+
+    function scrollTo(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    const sections = document.querySelectorAll('.section-card[id]');
+    const sidebarLinks = document.querySelectorAll('.sidebar-link');
+    const progressBar = document.getElementById('progress-bar');
+    const backTop = document.getElementById('back-top');
+
+    window.addEventListener('scroll', () => {
+      // progress bar
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.width = (scrollTop / docHeight * 100) + '%';
+
+      // back to top
+      backTop.classList.toggle('visible', scrollTop > 400);
+
+      // active sidebar link
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+      });
+      sidebarLinks.forEach((link, i) => {
+        link.classList.toggle('active', 's' + (i + 1) === current);
+      });
+    });
+
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>

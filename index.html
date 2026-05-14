@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gabarita Resende — Passe no Concurso da Prefeitura de Resende</title>
-  <meta name="description" content="O ebook definitivo para você passar no concurso da Prefeitura de Resende. Conteúdo objetivo, atualizado e focado no edital." />
+  <title>Gabarita OAB — 5.000 Questões Comentadas para Passar na OAB</title>
+  <meta name="description" content="O ebook com mais de 5.000 questões comentadas para você passar na OAB na primeira tentativa. Todas as disciplinas da 1ª fase, conteúdo objetivo e prático." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Inter', sans-serif;
-      color: #1F2937;
+      color: #1A1A1A;
       background: #fff;
       line-height: 1.6;
     }
@@ -24,21 +24,21 @@
 
     /* ===== VARIABLES ===== */
     :root {
-      --blue-dark:  #0D2B5E;
-      --blue-main:  #1A3C8F;
-      --blue-mid:   #2563EB;
-      --blue-light: #EFF6FF;
+      --red-dark:   #8B0000;
+      --red-main:   #C8102E;
+      --red-mid:    #E63950;
+      --red-light:  #FFF5F7;
       --gold:       #F59E0B;
       --gold-dark:  #D97706;
-      --text-dark:  #1F2937;
+      --text-dark:  #1A1A1A;
       --text-mid:   #374151;
       --text-light: #6B7280;
       --white:      #FFFFFF;
       --gray-light: #F9FAFB;
       --gray-border:#E5E7EB;
       --radius:     12px;
-      --shadow:     0 4px 24px rgba(13,43,94,.12);
-      --shadow-lg:  0 8px 40px rgba(13,43,94,.18);
+      --shadow:     0 4px 24px rgba(139,0,0,.12);
+      --shadow-lg:  0 8px 40px rgba(139,0,0,.18);
     }
 
     /* ===== LUCIDE ICON DEFAULTS ===== */
@@ -54,8 +54,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--blue-light);
-      color: var(--blue-mid);
+      background: var(--red-light);
+      color: var(--red-main);
       font-size: .75rem;
       font-weight: 700;
       letter-spacing: .08em;
@@ -68,11 +68,11 @@
     h2.section-title {
       font-size: clamp(1.6rem, 3.5vw, 2.2rem);
       font-weight: 800;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       line-height: 1.25;
       margin-bottom: 16px;
     }
-    h2.section-title span { color: var(--blue-mid); }
+    h2.section-title span { color: var(--red-main); }
     p.section-sub {
       font-size: 1.05rem;
       color: var(--text-light);
@@ -85,9 +85,9 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: var(--blue-dark);
+      background: var(--red-dark);
       padding: 14px 0;
-      box-shadow: 0 2px 12px rgba(0,0,0,.2);
+      box-shadow: 0 2px 12px rgba(0,0,0,.25);
     }
     .navbar .container {
       display: flex;
@@ -106,7 +106,7 @@
       align-items: center;
       gap: 8px;
       background: var(--gold);
-      color: var(--blue-dark);
+      color: var(--red-dark);
       font-weight: 700;
       font-size: .875rem;
       padding: 8px 20px;
@@ -118,7 +118,7 @@
 
     /* ===== HERO ===== */
     .hero {
-      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue-main) 60%, #1e4db7 100%);
+      background: linear-gradient(135deg, var(--red-dark) 0%, var(--red-main) 60%, #D42040 100%);
       padding: 80px 0 64px;
       position: relative;
       overflow: hidden;
@@ -127,7 +127,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
       pointer-events: none;
     }
     .hero .container {
@@ -166,7 +166,7 @@
     }
     .hero-sub {
       font-size: 1.05rem;
-      color: rgba(255,255,255,.8);
+      color: rgba(255,255,255,.82);
       margin-bottom: 32px;
       line-height: 1.7;
     }
@@ -186,7 +186,7 @@
     }
     .li-check {
       background: var(--gold);
-      color: var(--blue-dark);
+      color: var(--red-dark);
       width: 22px;
       height: 22px;
       border-radius: 50%;
@@ -202,7 +202,7 @@
       justify-content: center;
       gap: 10px;
       background: var(--gold);
-      color: var(--blue-dark);
+      color: var(--red-dark);
       font-weight: 800;
       font-size: 1.05rem;
       padding: 16px 36px;
@@ -240,15 +240,15 @@
     .ebook-3d { position: relative; width: 220px; }
     .ebook-cover {
       width: 220px;
-      height: 300px;
-      background: linear-gradient(145deg, #1e50b8, #0D2B5E);
+      height: 310px;
+      background: linear-gradient(145deg, #A50020, #6B0000);
       border-radius: 4px 12px 12px 4px;
-      box-shadow: -8px 12px 40px rgba(0,0,0,.5), inset -4px 0 8px rgba(0,0,0,.3);
+      box-shadow: -8px 12px 40px rgba(0,0,0,.55), inset -4px 0 8px rgba(0,0,0,.3);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: 28px 20px 20px;
+      padding: 28px 20px 22px;
       position: relative;
       overflow: hidden;
     }
@@ -266,15 +266,25 @@
       width: 8px; height: 100%;
       background: linear-gradient(to right, rgba(0,0,0,.4), transparent);
     }
-    .ebook-badge-top {
+    .ebook-seal {
+      width: 60px;
+      height: 60px;
       background: var(--gold);
-      color: var(--blue-dark);
-      font-size: .6rem;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 3px solid rgba(255,255,255,.3);
+      color: var(--red-dark);
+    }
+    .ebook-seal strong {
+      font-size: .65rem;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: .1em;
-      padding: 3px 10px;
-      border-radius: 99px;
+      letter-spacing: .04em;
+      line-height: 1.1;
+      text-align: center;
     }
     .ebook-icon {
       display: flex;
@@ -282,20 +292,20 @@
       justify-content: center;
       filter: drop-shadow(0 4px 8px rgba(0,0,0,.3));
     }
-    .ebook-icon svg { width: 56px; height: 56px; color: rgba(255,255,255,.85); }
+    .ebook-icon svg { width: 48px; height: 48px; color: rgba(255,255,255,.85); }
     .ebook-title-text { text-align: center; }
     .ebook-title-text strong {
       display: block;
       color: var(--white);
-      font-size: 1.35rem;
+      font-size: 1.2rem;
       font-weight: 900;
       letter-spacing: -.02em;
       line-height: 1.15;
     }
     .ebook-title-text strong span { color: var(--gold); }
     .ebook-title-text small {
-      color: rgba(255,255,255,.65);
-      font-size: .72rem;
+      color: rgba(255,255,255,.6);
+      font-size: .68rem;
       text-transform: uppercase;
       letter-spacing: .1em;
     }
@@ -303,14 +313,14 @@
       position: absolute;
       top: 0; right: 20px; bottom: 0;
       width: 30px;
-      background: linear-gradient(to right, transparent, rgba(255,255,255,.07), transparent);
+      background: linear-gradient(to right, transparent, rgba(255,255,255,.06), transparent);
     }
 
     /* ===== INFO BAR ===== */
     .social-bar {
-      background: var(--blue-light);
-      border-top: 1px solid var(--gray-border);
-      border-bottom: 1px solid var(--gray-border);
+      background: var(--red-light);
+      border-top: 1px solid #FECDD3;
+      border-bottom: 1px solid #FECDD3;
       padding: 20px 0;
     }
     .social-bar .container {
@@ -325,7 +335,7 @@
       align-items: center;
       gap: 10px;
       font-size: .9rem;
-      color: var(--blue-main);
+      color: var(--red-main);
       font-weight: 600;
     }
     .social-item svg { width: 20px; height: 20px; }
@@ -352,13 +362,13 @@
     .pain-card .card-icon {
       flex-shrink: 0;
       margin-top: 2px;
-      color: var(--blue-mid);
+      color: var(--red-mid);
     }
     .pain-card .card-icon svg { width: 28px; height: 28px; }
     .pain-card h3 {
       font-size: 1rem;
       font-weight: 700;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       margin-bottom: 6px;
     }
     .pain-card p { font-size: .9rem; color: var(--text-light); }
@@ -384,25 +394,25 @@
     .feature-icon {
       width: 44px;
       height: 44px;
-      background: var(--blue-light);
+      background: var(--red-light);
       border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--blue-mid);
+      color: var(--red-main);
       flex-shrink: 0;
     }
     .feature-icon svg { width: 22px; height: 22px; }
     .feature-item h4 {
       font-size: 1rem;
       font-weight: 700;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       margin-bottom: 4px;
     }
     .feature-item p { font-size: .875rem; color: var(--text-light); }
     .solution-visual { display: flex; justify-content: center; }
     .solution-card-visual {
-      background: linear-gradient(135deg, var(--blue-dark), var(--blue-main));
+      background: linear-gradient(135deg, var(--red-dark), var(--red-main));
       border-radius: 20px;
       padding: 40px 32px;
       box-shadow: var(--shadow-lg);
@@ -468,12 +478,12 @@
     }
     .module-card:hover {
       box-shadow: var(--shadow);
-      border-color: var(--blue-mid);
+      border-color: var(--red-mid);
     }
     .module-number {
       width: 36px;
       height: 36px;
-      background: var(--blue-dark);
+      background: var(--red-dark);
       color: var(--white);
       border-radius: 8px;
       display: flex;
@@ -486,7 +496,7 @@
     .module-card h4 {
       font-size: .95rem;
       font-weight: 700;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       margin-bottom: 4px;
     }
     .module-card p { font-size: .82rem; color: var(--text-light); }
@@ -508,7 +518,7 @@
     }
     .why-card:hover {
       box-shadow: var(--shadow);
-      border-color: var(--blue-mid);
+      border-color: var(--red-mid);
     }
     .why-icon {
       display: flex;
@@ -516,22 +526,22 @@
       justify-content: center;
       width: 48px;
       height: 48px;
-      background: var(--blue-light);
+      background: var(--red-light);
       border-radius: 12px;
-      color: var(--blue-mid);
+      color: var(--red-main);
       margin-bottom: 16px;
     }
     .why-icon svg { width: 24px; height: 24px; }
     .why-card h3 {
       font-size: 1rem;
       font-weight: 700;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       margin-bottom: 8px;
     }
     .why-card p { font-size: .88rem; color: var(--text-light); line-height: 1.7; }
 
     /* ===== OFFER ===== */
-    .offer { background: linear-gradient(135deg, var(--blue-dark), var(--blue-main)); }
+    .offer { background: linear-gradient(135deg, var(--red-dark), var(--red-main)); }
     .offer-card {
       background: var(--white);
       border-radius: 24px;
@@ -559,7 +569,7 @@
     .offer-title {
       font-size: clamp(1.4rem, 3vw, 2rem);
       font-weight: 900;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       margin-bottom: 8px;
     }
     .offer-subtitle { font-size: .95rem; color: var(--text-light); margin-bottom: 32px; }
@@ -595,7 +605,7 @@
     .price-main {
       font-size: 3.5rem;
       font-weight: 900;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       line-height: 1;
       letter-spacing: -.03em;
     }
@@ -617,7 +627,7 @@
       gap: 12px;
       width: 100%;
       background: var(--gold);
-      color: var(--blue-dark);
+      color: var(--red-dark);
       font-weight: 800;
       font-size: 1.15rem;
       padding: 18px 36px;
@@ -652,41 +662,6 @@
     }
     .sec-badge svg { width: 14px; height: 14px; }
 
-    /* ===== GUARANTEE ===== */
-    .guarantee {
-      background: var(--gray-light);
-      border-top: 1px solid var(--gray-border);
-    }
-    .guarantee-box {
-      display: flex;
-      align-items: center;
-      gap: 40px;
-      background: var(--white);
-      border: 2px solid #D1FAE5;
-      border-radius: 20px;
-      padding: 40px 48px;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-    .guarantee-icon-wrap {
-      flex-shrink: 0;
-      width: 90px;
-      height: 90px;
-      background: #D1FAE5;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #059669;
-    }
-    .guarantee-icon-wrap svg { width: 44px; height: 44px; }
-    .guarantee-box h3 {
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: var(--blue-dark);
-      margin-bottom: 10px;
-    }
-    .guarantee-box p { font-size: .95rem; color: var(--text-mid); line-height: 1.7; }
 
     /* ===== FAQ ===== */
     .faq-list {
@@ -710,7 +685,7 @@
       font-family: inherit;
       font-size: .97rem;
       font-weight: 700;
-      color: var(--blue-dark);
+      color: var(--red-dark);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -718,11 +693,11 @@
       gap: 12px;
       transition: background .2s;
     }
-    .faq-question:hover { background: var(--blue-light); }
-    .faq-question.open { background: var(--blue-light); color: var(--blue-mid); }
+    .faq-question:hover { background: var(--red-light); }
+    .faq-question.open { background: var(--red-light); color: var(--red-main); }
     .faq-chevron {
       flex-shrink: 0;
-      color: var(--blue-mid);
+      color: var(--red-main);
       transition: transform .3s;
     }
     .faq-chevron svg { width: 16px; height: 16px; }
@@ -743,7 +718,7 @@
 
     /* ===== FOOTER ===== */
     footer {
-      background: var(--blue-dark);
+      background: var(--red-dark);
       color: rgba(255,255,255,.6);
       padding: 40px 0;
       text-align: center;
@@ -770,7 +745,7 @@
       right: 24px;
       z-index: 99;
       background: var(--gold);
-      color: var(--blue-dark);
+      color: var(--red-dark);
       font-weight: 800;
       font-size: .9rem;
       padding: 14px 24px;
@@ -827,7 +802,7 @@
   <!-- NAVBAR -->
   <nav class="navbar">
     <div class="container">
-      <div class="navbar-logo">Gabarita<span>Resende</span></div>
+      <div class="navbar-logo">Gabarita<span>OAB</span></div>
       <a href="#oferta" class="navbar-cta">
         Quero o Ebook
         <i data-lucide="arrow-right"></i>
@@ -840,40 +815,42 @@
     <div class="container">
       <div class="hero-content">
         <div class="hero-tag">
-          <i data-lucide="award"></i>
-          Concurso Prefeitura de Resende
+          <i data-lucide="scale"></i>
+          Exame da OAB — 1ª Fase
         </div>
         <h1>
-          Pare de estudar errado e
-          <span>passe de vez no concurso!</span>
+          Mais de 5.000 questões para você
+          <span>passar na OAB de vez!</span>
         </h1>
         <p class="hero-sub">
-          O <strong>Gabarita Resende</strong> é o ebook focado 100% no edital da Prefeitura de Resende —
-          conteúdo objetivo, exercícios resolvidos e estratégias claras para você chegar bem preparado à prova.
+          O <strong>Gabarita OAB</strong> reúne mais de 5.000 questões comentadas, teoria objetiva
+          e todas as disciplinas da 1ª fase — para você estudar com foco, sem desperdício de tempo.
         </p>
         <ul class="hero-checks">
-          <li><span class="li-check"><i data-lucide="check"></i></span>Conteúdo alinhado ao último edital</li>
-          <li><span class="li-check"><i data-lucide="check"></i></span>Linguagem clara, sem enrolação</li>
-          <li><span class="li-check"><i data-lucide="check"></i></span>Questões comentadas por disciplina</li>
-          <li><span class="li-check"><i data-lucide="check"></i></span>Acesso imediato após a compra</li>
+          <li><span class="li-check"><i data-lucide="check"></i></span>+5.000 questões com gabarito comentado</li>
+          <li><span class="li-check"><i data-lucide="check"></i></span>12 disciplinas da 1ª fase cobertas</li>
+          <li><span class="li-check"><i data-lucide="check"></i></span>Teoria objetiva + questões por tema</li>
+          <li><span class="li-check"><i data-lucide="check"></i></span>Acesso imediato em PDF, leia onde quiser</li>
         </ul>
         <a href="#oferta" class="btn-primary">
-          Quero o Gabarita Resende
+          Quero o Gabarita OAB
           <i data-lucide="arrow-right"></i>
         </a>
         <p class="hero-price-note">
           <i data-lucide="lock"></i>
-          Pagamento 100% seguro · Acesso imediato · Garantia de 7 dias
+          Pagamento 100% seguro · Acesso imediato · PDF vitalício
         </p>
       </div>
       <div class="ebook-wrap">
         <div class="ebook-3d">
           <div class="ebook-cover">
-            <div class="ebook-badge-top">Edição 2025</div>
-            <div class="ebook-icon"><i data-lucide="landmark"></i></div>
+            <div class="ebook-seal">
+              <strong>+5.000<br>Questões</strong>
+            </div>
+            <div class="ebook-icon"><i data-lucide="scale"></i></div>
             <div class="ebook-title-text">
-              <strong>Gabarita<span>Resende</span></strong>
-              <small>Prefeitura de Resende</small>
+              <strong>Gabarita<span>OAB</span></strong>
+              <small>Exame da OAB · 1ª Fase</small>
             </div>
             <div class="ebook-shine"></div>
           </div>
@@ -887,7 +864,7 @@
     <div class="container">
       <div class="social-item"><i data-lucide="smartphone"></i> Acesso imediato no celular</div>
       <div class="social-item"><i data-lucide="lock"></i> Compra 100% segura</div>
-      <div class="social-item"><i data-lucide="shield-check"></i> Garantia de 7 dias</div>
+      <div class="social-item"><i data-lucide="shield-check"></i> Compra protegida</div>
       <div class="social-item"><i data-lucide="file-text"></i> PDF para qualquer dispositivo</div>
     </div>
   </div>
@@ -896,35 +873,35 @@
   <section class="pain section">
     <div class="container text-center fade-in">
       <div class="badge"><i data-lucide="help-circle"></i> Você se identifica?</div>
-      <h2 class="section-title">Por que tantos candidatos <span>reprovam</span>?</h2>
-      <p class="section-sub">Não é falta de esforço — é falta de direcionamento. Veja os erros mais comuns:</p>
+      <h2 class="section-title">Por que tantos bacharéis <span>reprovam na OAB</span>?</h2>
+      <p class="section-sub">Não é falta de capacidade — é falta de estratégia e do material certo. Veja os erros mais comuns:</p>
       <div class="pain-grid">
         <div class="pain-card">
           <div class="card-icon"><i data-lucide="book-open"></i></div>
           <div>
-            <h3>Material genérico demais</h3>
-            <p>Apostilas cheias de conteúdo que não cai na prova da Prefeitura de Resende, fazendo você perder tempo precioso.</p>
+            <h3>Teoria demais, prática de menos</h3>
+            <p>Horas lendo manuais sem resolver questões. O exame cobra raciocínio prático — e sem treino, a teoria não se converte em acerto.</p>
           </div>
         </div>
         <div class="pain-card">
           <div class="card-icon"><i data-lucide="alert-circle"></i></div>
           <div>
-            <h3>Edital confuso e intimidador</h3>
-            <p>Dificuldade em interpretar o edital e definir quais temas priorizar nos estudos para cada cargo.</p>
+            <h3>Questões sem comentário</h3>
+            <p>Resolver questões sem entender o fundamento gera insegurança. Você acerta por acaso ou erra sem saber por quê.</p>
           </div>
         </div>
         <div class="pain-card">
           <div class="card-icon"><i data-lucide="clock"></i></div>
           <div>
-            <h3>Tempo de estudo desperdiçado</h3>
-            <p>Horas estudando assuntos que representam apenas 5% das questões, enquanto o que realmente cai fica de lado.</p>
+            <h3>Tempo de estudo mal direcionado</h3>
+            <p>Dedicar horas a disciplinas que têm pouco peso no exame, enquanto temas recorrentes ficam de lado.</p>
           </div>
         </div>
         <div class="pain-card">
-          <div class="card-icon"><i data-lucide="pencil"></i></div>
+          <div class="card-icon"><i data-lucide="repeat"></i></div>
           <div>
-            <h3>Falta de exercícios práticos</h3>
-            <p>Teoria sem questões resolvidas e comentadas gera insegurança na hora da prova, quando o tempo é curto.</p>
+            <h3>Segunda, terceira tentativa…</h3>
+            <p>Cada exame reprovado gera mais ansiedade. O problema não é você — é o método. Com o material certo, isso muda.</p>
           </div>
         </div>
       </div>
@@ -939,57 +916,57 @@
           <div class="badge"><i data-lucide="lightbulb"></i> A solução</div>
           <h2 class="section-title">Tudo que você precisa, <span>em um único lugar</span></h2>
           <p style="color:var(--text-light); margin-bottom: 8px;">
-            O <strong>Gabarita Resende</strong> foi desenvolvido com base nos editais e provas anteriores da Prefeitura de Resende —
-            para que cada minuto do seu estudo valha mais.
+            O <strong>Gabarita OAB</strong> foi construído para quem quer resultados reais:
+            mais de 5.000 questões organizadas por disciplina, com gabarito comentado e resumos diretos ao ponto.
           </p>
           <div class="solution-features">
             <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="list-checks"></i></div>
+              <div>
+                <h4>+5.000 questões comentadas</h4>
+                <p>Questões de exames anteriores e inéditas, organizadas por disciplina e tema, com explicação completa de cada alternativa.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="book-marked"></i></div>
+              <div>
+                <h4>Resumos por disciplina</h4>
+                <p>Teoria objetiva antes de cada bloco de questões — sem enrolação, focada nos pontos que mais caem no exame.</p>
+              </div>
+            </div>
+            <div class="feature-item">
               <div class="feature-icon"><i data-lucide="target"></i></div>
               <div>
-                <h4>Foco total no edital</h4>
-                <p>Cada capítulo corresponde diretamente a um tópico cobrado nas provas da Prefeitura de Resende.</p>
-              </div>
-            </div>
-            <div class="feature-item">
-              <div class="feature-icon"><i data-lucide="message-square"></i></div>
-              <div>
-                <h4>Linguagem acessível</h4>
-                <p>Sem juridiquês ou academês. Explicação direta, como se um professor particular estivesse ao seu lado.</p>
-              </div>
-            </div>
-            <div class="feature-item">
-              <div class="feature-icon"><i data-lucide="check-square"></i></div>
-              <div>
-                <h4>Questões resolvidas e comentadas</h4>
-                <p>Exercícios com gabarito explicado para você entender o raciocínio da banca, não só decorar a resposta.</p>
+                <h4>Foco nos temas recorrentes</h4>
+                <p>Filtro de frequência por assunto para você priorizar o que mais aparece e maximizar seu aproveitamento.</p>
               </div>
             </div>
             <div class="feature-item">
               <div class="feature-icon"><i data-lucide="smartphone"></i></div>
               <div>
                 <h4>Leia onde e quando quiser</h4>
-                <p>Formato PDF otimizado para celular, tablet e computador. Estude no ônibus, no intervalo ou em casa.</p>
+                <p>PDF otimizado para celular, tablet e computador. Estude no ônibus, no intervalo ou em casa, online ou offline.</p>
               </div>
             </div>
           </div>
         </div>
         <div class="solution-visual fade-in">
           <div class="solution-card-visual">
-            <div class="big-icon"><i data-lucide="graduation-cap"></i></div>
-            <h3>Gabarita<span>Resende</span></h3>
-            <p>Ebook focado no edital da Prefeitura de Resende</p>
+            <div class="big-icon"><i data-lucide="scale"></i></div>
+            <h3>Gabarita<span>OAB</span></h3>
+            <p>O ebook mais completo para a 1ª fase do Exame da Ordem</p>
             <div class="solution-stats">
               <div class="stat-box">
-                <strong>+200</strong>
-                <span>Questões resolvidas</span>
+                <strong>+5.000</strong>
+                <span>Questões comentadas</span>
               </div>
               <div class="stat-box">
-                <strong>10+</strong>
+                <strong>12</strong>
                 <span>Disciplinas cobertas</span>
               </div>
               <div class="stat-box">
                 <strong>100%</strong>
-                <span>Foco no edital</span>
+                <span>1ª fase OAB</span>
               </div>
               <div class="stat-box">
                 <strong>PDF</strong>
@@ -1006,77 +983,91 @@
   <section class="contents section">
     <div class="container text-center fade-in">
       <div class="badge"><i data-lucide="list"></i> O que está incluso</div>
-      <h2 class="section-title">Conteúdo completo do <span>Gabarita Resende</span></h2>
-      <p class="section-sub">Mais de 10 módulos cobrindo todas as disciplinas que caem na prova.</p>
+      <h2 class="section-title">As <span>12 disciplinas</span> da 1ª fase cobertas</h2>
+      <p class="section-sub">Todas as matérias cobradas no Exame da OAB, com teoria e questões comentadas.</p>
       <div class="modules-grid">
         <div class="module-card">
           <div class="module-number">01</div>
           <div>
-            <h4>Língua Portuguesa</h4>
-            <p>Interpretação de texto, gramática, ortografia e questões estilo banca.</p>
+            <h4>Ética Profissional e Estatuto da OAB</h4>
+            <p>EOAB, Código de Ética, infrações, sanções e incompatibilidades. Essencial — sempre presente no exame.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">02</div>
           <div>
-            <h4>Raciocínio Lógico e Matemática</h4>
-            <p>Lógica proposicional, conjuntos, porcentagem, juros e resolução de problemas.</p>
+            <h4>Direito Constitucional</h4>
+            <p>Direitos fundamentais, organização do Estado, controle de constitucionalidade e remédios constitucionais.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">03</div>
           <div>
-            <h4>Noções de Informática</h4>
-            <p>Windows, pacote Office, internet, segurança digital e conceitos básicos de TI.</p>
+            <h4>Direito Civil</h4>
+            <p>Pessoas, bens, negócios jurídicos, família, contratos, responsabilidade civil e sucessões.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">04</div>
           <div>
-            <h4>Direito Constitucional</h4>
-            <p>Princípios fundamentais, direitos e garantias, organização do Estado.</p>
+            <h4>Direito Penal</h4>
+            <p>Teoria do crime, tipicidade, ilicitude, culpabilidade, concurso de pessoas e crimes em espécie.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">05</div>
           <div>
-            <h4>Direito Administrativo</h4>
-            <p>Atos administrativos, licitações, contratos, servidores públicos e Lei de Improbidade.</p>
+            <h4>Direito Processual Civil</h4>
+            <p>Processo de conhecimento, cumprimento de sentença, recursos e tutelas provisórias.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">06</div>
           <div>
-            <h4>Atualidades e Conhecimentos Gerais</h4>
-            <p>Panorama nacional, economia, meio ambiente e história de Resende e do Rio de Janeiro.</p>
+            <h4>Direito Processual Penal</h4>
+            <p>Inquérito policial, ação penal, prisões, provas, procedimentos e recursos.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">07</div>
           <div>
-            <h4>Lei Orgânica de Resende</h4>
-            <p>Organização municipal, câmara, poderes, administração e tributação local.</p>
+            <h4>Direito Administrativo</h4>
+            <p>Atos e poderes administrativos, licitações, contratos, servidores públicos e improbidade.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">08</div>
           <div>
-            <h4>Simulado Completo Comentado</h4>
-            <p>Prova modelo com 50 questões estilo banca e gabarito 100% comentado.</p>
+            <h4>Direito Tributário</h4>
+            <p>Sistema tributário nacional, espécies tributárias, obrigação tributária e processo administrativo fiscal.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">09</div>
           <div>
-            <h4>Cronograma de Estudos</h4>
-            <p>Plano de 30, 60 e 90 dias para organizar sua preparação sem estresse.</p>
+            <h4>Direito do Trabalho e Processo do Trabalho</h4>
+            <p>Contrato de trabalho, FGTS, férias, rescisão, processo trabalhista e reforma trabalhista.</p>
           </div>
         </div>
         <div class="module-card">
           <div class="module-number">10</div>
           <div>
-            <h4>Dicas de Prova e Psicologia do Concurso</h4>
-            <p>Como gerenciar ansiedade, o que fazer no dia da prova e técnicas de memorização.</p>
+            <h4>Direito Empresarial</h4>
+            <p>Tipos societários, títulos de crédito, recuperação judicial e falência.</p>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-number">11</div>
+          <div>
+            <h4>Direito do Consumidor</h4>
+            <p>CDC, responsabilidade do fornecedor, práticas abusivas e proteção contratual.</p>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-number">12</div>
+          <div>
+            <h4>Direito Internacional</h4>
+            <p>Fontes, sujeitos do direito internacional, tratados, imunidades e direitos humanos.</p>
           </div>
         </div>
       </div>
@@ -1087,28 +1078,28 @@
   <section class="section">
     <div class="container text-center fade-in">
       <div class="badge"><i data-lucide="info"></i> Nossa proposta</div>
-      <h2 class="section-title">Por que o <span>Gabarita Resende</span> faz diferença?</h2>
-      <p class="section-sub">Não prometemos milagre — prometemos o material mais direto e focado que você vai encontrar para este concurso.</p>
+      <h2 class="section-title">Por que o <span>Gabarita OAB</span> faz diferença?</h2>
+      <p class="section-sub">Não prometemos milagre — prometemos o material mais direto e completo que você vai encontrar para a 1ª fase.</p>
       <div class="why-grid">
         <div class="why-card">
-          <div class="why-icon"><i data-lucide="target"></i></div>
-          <h3>Sem enrolação</h3>
-          <p>O edital é o nosso roteiro. Cada página do ebook existe porque aquele conteúdo já apareceu — ou tem grande chance de aparecer — na prova da Prefeitura de Resende.</p>
+          <div class="why-icon"><i data-lucide="list-checks"></i></div>
+          <h3>Volume + qualidade</h3>
+          <p>Mais de 5.000 questões não é quantidade por quantidade — é exposição suficiente para você reconhecer padrões, pegar o raciocínio da banca e ganhar segurança real.</p>
         </div>
         <div class="why-card">
-          <div class="why-icon"><i data-lucide="brain"></i></div>
-          <h3>Estudo inteligente</h3>
-          <p>Em vez de tentar cobrir tudo, o Gabarita Resende te mostra o que tem mais peso. Isso libera tempo para revisar, praticar e chegar confiante no dia da prova.</p>
+          <div class="why-icon"><i data-lucide="message-square"></i></div>
+          <h3>Comentários que ensinam</h3>
+          <p>Cada questão tem o gabarito explicado com o fundamento legal e a lógica da resposta. Você entende o porquê de cada alternativa estar certa ou errada.</p>
         </div>
         <div class="why-card">
           <div class="why-icon"><i data-lucide="pen-line"></i></div>
-          <h3>Teoria + prática</h3>
-          <p>Cada módulo combina explicação clara com questões resolvidas. Você não só aprende o conteúdo — você aprende a responder como a banca quer.</p>
+          <h3>Teoria + prática integradas</h3>
+          <p>Resumos curtos antes dos blocos de questões para revisar o tema e ir direto à prática. Sem precisar consultar vários materiais ao mesmo tempo.</p>
         </div>
         <div class="why-card">
-          <div class="why-icon"><i data-lucide="shield-check"></i></div>
-          <h3>Risco zero</h3>
-          <p>Se você ler o material e achar que não valeu o investimento, devolvemos 100% do seu dinheiro em até 7 dias. Sem burocracia, sem perguntas.</p>
+          <div class="why-icon"><i data-lucide="zap"></i></div>
+          <h3>Resultado real</h3>
+          <p>Quem pratica muito resolve rápido. Com +5.000 questões comentadas, você chega ao dia do exame com velocidade e segurança para acertar sob pressão.</p>
         </div>
       </div>
     </div>
@@ -1118,18 +1109,19 @@
   <section id="oferta" class="offer section">
     <div class="container fade-in">
       <div class="offer-card">
-        <div class="offer-tag"><i data-lucide="book"></i> Tudo incluso em um único acesso</div>
-        <h2 class="offer-title">Gabarita Resende — Edição Completa</h2>
-        <p class="offer-subtitle">Tudo que você precisa para passar no concurso da Prefeitura de Resende</p>
+        <div class="offer-tag"><i data-lucide="book"></i> Acesso completo a tudo em um único lugar</div>
+        <h2 class="offer-title">Gabarita OAB — Edição Completa</h2>
+        <p class="offer-subtitle">Tudo que você precisa para passar na 1ª fase do Exame da OAB</p>
 
         <ul class="bonus-list">
-          <li><span class="check"><i data-lucide="check"></i></span> Ebook principal com todo o conteúdo do edital</li>
-          <li><span class="check"><i data-lucide="check"></i></span> +200 questões resolvidas e comentadas</li>
-          <li><span class="check"><i data-lucide="check"></i></span> Simulado completo estilo banca</li>
-          <li><span class="check"><i data-lucide="check"></i></span> Cronograma de estudos (30, 60 e 90 dias)</li>
-          <li><span class="check"><i data-lucide="check"></i></span> Módulo Lei Orgânica de Resende</li>
-          <li><span class="check"><i data-lucide="check"></i></span> Dicas de prova e controle de ansiedade</li>
-          <li><span class="check"><i data-lucide="check"></i></span> Acesso imediato após o pagamento</li>
+          <li><span class="check"><i data-lucide="check"></i></span> +5.000 questões comentadas organizadas por disciplina</li>
+          <li><span class="check"><i data-lucide="check"></i></span> 12 disciplinas completas da 1ª fase da OAB</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Resumos de teoria objetiva por tema</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Gabarito com explicação de todas as alternativas</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Filtro por frequência dos temas mais cobrados</li>
+          <li><span class="check"><i data-lucide="check"></i></span> PDF otimizado para celular, tablet e computador</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Acesso vitalício — sem mensalidade, sem prazo</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Compra segura via Pix, cartão ou boleto</li>
         </ul>
 
         <div class="price-block">
@@ -1139,10 +1131,10 @@
           <div class="price-note">Pagamento único · Acesso vitalício ao PDF</div>
         </div>
 
-        <!-- BOTÃO ASAAS — substitua o href pelo seu link de pagamento Asaas -->
+        <!-- BOTÃO DE COMPRA — substitua o href pelo seu link de pagamento -->
         <a href="https://www.asaas.com/c/SEU_LINK_AQUI" target="_blank" class="btn-buy" id="btn-comprar">
           <i data-lucide="shopping-cart"></i>
-          QUERO GABARITAR AGORA
+          QUERO PASSAR NA OAB AGORA
           <i data-lucide="arrow-right"></i>
         </a>
 
@@ -1150,30 +1142,12 @@
           <span class="sec-badge"><i data-lucide="lock"></i> Pagamento seguro</span>
           <span class="sec-badge"><i data-lucide="zap"></i> Acesso imediato</span>
           <span class="sec-badge"><i data-lucide="credit-card"></i> Cartão, Pix ou Boleto</span>
-          <span class="sec-badge"><i data-lucide="shield-check"></i> Garantia 7 dias</span>
+          <span class="sec-badge"><i data-lucide="shield-check"></i> Compra protegida</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- GARANTIA -->
-  <section class="guarantee section-sm">
-    <div class="container fade-in">
-      <div class="guarantee-box">
-        <div class="guarantee-icon-wrap">
-          <i data-lucide="shield-check"></i>
-        </div>
-        <div>
-          <h3>Garantia incondicional de 7 dias</h3>
-          <p>
-            Se por qualquer motivo você não ficar satisfeito com o Gabarita Resende, basta enviar um e-mail
-            dentro de 7 dias após a compra e devolvemos 100% do seu dinheiro. Sem burocracia, sem perguntas.
-            Você não tem nada a perder — e uma aprovação a ganhar.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- FAQ -->
   <section class="section">
@@ -1192,11 +1166,20 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            O conteúdo é mesmo focado no concurso de Resende?
+            O material cobre as questões mais recentes da OAB?
             <span class="faq-chevron"><i data-lucide="chevron-down"></i></span>
           </button>
           <div class="faq-answer">
-            <p>Sim! O Gabarita Resende foi elaborado com base nos editais e provas anteriores da Prefeitura de Resende. Cada módulo corresponde a disciplinas e tópicos que aparecem nos concursos do município.</p>
+            <p>Sim! O Gabarita OAB inclui questões de exames anteriores, organizadas por disciplina e atualizadas de acordo com as últimas edições. Os comentários consideram a legislação vigente.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Serve para quem vai fazer a OAB pela primeira vez?
+            <span class="faq-chevron"><i data-lucide="chevron-down"></i></span>
+          </button>
+          <div class="faq-answer">
+            <p>Com certeza. O material foi pensado tanto para quem está se preparando pela primeira vez quanto para quem já tentou e quer reforçar os pontos mais cobrados. Os resumos ajudam quem precisa revisar e as questões treinam quem já conhece a teoria.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -1219,20 +1202,11 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            Como funciona a garantia de 7 dias?
+            Quantas questões o ebook tem ao todo?
             <span class="faq-chevron"><i data-lucide="chevron-down"></i></span>
           </button>
           <div class="faq-answer">
-            <p>Se dentro de 7 dias após a compra você não ficar satisfeito, basta nos enviar um e-mail solicitando o reembolso. Devolvemos 100% do valor pago, sem questionamentos. É seu direito garantido pelo Código de Defesa do Consumidor.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleFaq(this)">
-            O ebook vale para todos os cargos do concurso?
-            <span class="faq-chevron"><i data-lucide="chevron-down"></i></span>
-          </button>
-          <div class="faq-answer">
-            <p>O Gabarita Resende cobre as disciplinas da parte de conhecimentos gerais/básicos, que são comuns à maioria dos cargos. Para cargos que exigem conhecimentos específicos de área técnica, recomendamos complementar com material específico da profissão.</p>
+            <p>O Gabarita OAB conta com mais de 5.000 questões distribuídas entre as 12 disciplinas da 1ª fase. Cada questão possui gabarito comentado com o fundamento legal e a explicação de todas as alternativas.</p>
           </div>
         </div>
       </div>
@@ -1243,12 +1217,12 @@
   <footer>
     <div class="container">
       <div class="footer-links">
-        <a href="mailto:contato@gabaritaresende.com.br">contato@gabaritaresende.com.br</a>
-        <a href="#">Política de Privacidade</a>
-        <a href="#">Termos de Uso</a>
+        <a href="mailto:contato@gabaritaoab.com.br">contato@gabaritaoab.com.br</a>
+        <a href="politica-privacidade.html">Política de Privacidade</a>
+        <a href="termos-de-uso.html">Termos de Uso</a>
       </div>
-      <p>&copy; 2025 <strong>Gabarita Resende</strong> · Todos os direitos reservados</p>
-      <p style="margin-top:8px; font-size:.8rem;">Este produto é um ebook digital (PDF). Não é produto oficial da Prefeitura de Resende.</p>
+      <p>&copy; 2025 <strong>Gabarita OAB</strong> · Todos os direitos reservados</p>
+      <p style="margin-top:8px; font-size:.8rem;">Este produto é um ebook digital (PDF). Não possui vínculo com a OAB ou a FGV.</p>
     </div>
   </footer>
 
